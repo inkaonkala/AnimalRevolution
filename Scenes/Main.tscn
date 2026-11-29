@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=3 uid="uid://b68r2scjeqgfc"]
+[gd_scene load_steps=22 format=3 uid="uid://b68r2scjeqgfc"]
 
 [ext_resource type="Script" uid="uid://uux8owbv5jwo" path="res://Scripts/main.gd" id="1_grg3l"]
 [ext_resource type="PackedScene" uid="uid://b1phauu4lt1e8" path="res://Scenes/player.tscn" id="2_frkhe"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://ta717pvkxahs" path="res://Scenes/Floors/5_DogFloor.tscn" id="5_erwvk"]
 [ext_resource type="Texture2D" uid="uid://bg53djf7ywm7b" path="res://Assets/SideBar/animalbase.png" id="5_h1m7h"]
 [ext_resource type="PackedScene" uid="uid://hm3q3v5kw6kc" path="res://Scenes/PickUpStuff.tscn" id="6_2w5on"]
+[ext_resource type="Script" uid="uid://xuwbfiy88m6w" path="res://Scripts/floor_manager.gd" id="6_fq0cl"]
 [ext_resource type="Texture2D" uid="uid://cxbxfhvrof4ag" path="res://Assets/Collectables/ballB.png" id="7_346fj"]
 [ext_resource type="Texture2D" uid="uid://bcashksx4nijc" path="res://Assets/Collectables/bottle.png" id="8_0sclb"]
 [ext_resource type="PackedScene" uid="uid://ckmu5j1jfg43k" path="res://Scenes/Floors/4th_floor.tscn" id="9_sxkr1"]
@@ -166,6 +167,9 @@ offset_bottom = 303.0
 scale = Vector2(4, 4)
 text = "test"
 
+[node name="FloorManager" type="Node2D" parent="."]
+script = ExtResource("6_fq0cl")
+
 [node name="FloorContainer" type="Node" parent="."]
 
 [node name="Rooftop" parent="FloorContainer" instance=ExtResource("4_h1m7h")]
@@ -288,9 +292,9 @@ volume_db = -10.948
 
 [node name="TalkBox" parent="." instance=ExtResource("20_sxkr1")]
 
-[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/RoofTop" to="." method="_on_roof_top_pressed"]
-[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorFive" to="." method="_on_floor_five_pressed"]
-[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorFour" to="." method="_on_floor_four_pressed"]
-[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorThree" to="." method="_on_floor_three_pressed"]
-[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorTwo" to="." method="_on_floor_two_pressed"]
+[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/RoofTop" to="FloorManager" method="_on_roof_top_pressed"]
+[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorFive" to="FloorManager" method="_on_floor_five_pressed"]
+[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorFour" to="FloorManager" method="_on_floor_four_pressed"]
+[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorThree" to="FloorManager" method="_on_floor_three_pressed"]
+[connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorTwo" to="FloorManager" method="_on_floor_two_pressed"]
 [connection signal="pressed" from="CanvasHints/ElevatorPop/Sprite2D/floorOne" to="." method="_on_floor_one_pressed"]
