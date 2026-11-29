@@ -11,6 +11,7 @@ extends Node
 @onready var elevator_sound = $"../elevatorSound"
 
 var near_elevator := false
+var near_stairs := false
 
 var floor_names = {
 	"FirstFloor": "1",
@@ -18,7 +19,8 @@ var floor_names = {
 	"ThirdFloor": "3",
 	"FourthFloor": "4",
 	"FifthFloor": "5",
-	"Rooftop": "Roof"
+	"Rooftop": "Roof",
+	"Basement": "Basement"
 }
 
 
@@ -46,8 +48,11 @@ func _process(_delta: float) -> void:
 	if elevator_popup.visible:
 		return
 
-	if near_elevator and Input.is_action_just_pressed("interact"):
-		open_elevator_popup()
+	if Input.is_action_just_pressed("interact"):
+		if near_stairs:
+			use_stairs()
+		elif near_elevator:	
+			open_elevator_popup()
 
 
 func spawn_player(spawn_name: String) -> void:
@@ -65,8 +70,11 @@ func update_floor_ui() -> void:
 # ELEVATOR
 
 func setup_elevator(floor_node: Node) -> void:
-	var elevator_area = floor_node.get_node("AreaElevator")
+	var elevator_area = floor_node.get_node_or_null("AreaElevator")
 
+	if elevator_area == null:
+		return
+		
 	if not elevator_area.body_entered.is_connected(enter_elevator):
 		elevator_area.body_entered.connect(enter_elevator)
 
@@ -115,8 +123,41 @@ func _on_floor_two_pressed() -> void:
 func _on_floor_one_pressed() -> void:
 	change_floor("FirstFloor")
 
+#BASEMENT 
 
-# FLOOR MANAGEMENT
+func use_stairs() -> void:
+	if current_floor.name == "FirstFloor":
+		change_floor("Basement", "StairsSpawn")
+
+	elif current_floor.name == "Basement":
+		change_floor("FirstFloor", "StairsSpawn")
+
+func setup_stairs(floor_node: Node) -> void:
+	var stairs_area = floor_node.get_node_or_null("AreaStairs")
+
+	if stairs_area == null:
+		return
+
+	if not stairs_area.body_entered.is_connected(enter_stairs):
+		stairs_area.body_entered.connect(enter_stairs)
+
+	if not stairs_area.body_exited.is_connected(exit_stairs):
+		stairs_area.body_exited.connect(exit_stairs)
+
+
+func enter_stairs(body: Node) -> void:
+	if body == player:
+		near_stairs = true
+		hint_e.visible = true
+
+
+func exit_stairs(body: Node) -> void:
+	if body == player:
+		near_stairs = false
+		hint_e.visible = false
+
+
+# FLOOR MANAGEr
 
 func change_floor(
 	floor_name: String,
@@ -126,6 +167,7 @@ func change_floor(
 	elevator_popup.visible = false
 	hint_e.visible = false
 	near_elevator = false
+	near_stairs = false
 
 	current_floor.visible = false
 	current_floor.process_mode = Node.PROCESS_MODE_DISABLED
@@ -138,6 +180,7 @@ func change_floor(
 	set_floor_active(current_floor, true)
 
 	setup_elevator(current_floor)
+	setup_stairs(current_floor)
 	spawn_player(spawn_name)
 	update_floor_ui()
 

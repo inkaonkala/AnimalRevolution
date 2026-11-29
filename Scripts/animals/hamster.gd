@@ -28,6 +28,7 @@ func talk() -> void:
 		return
 
 	await say_this("Use my baby to dig the soil!")
+	DialogueManager.close()
 	await spawn_baby()
 
 func move_to_rooftop() -> void:

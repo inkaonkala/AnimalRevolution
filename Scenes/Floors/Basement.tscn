@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cc13py1wb2ctl" path="res://Assets/RoomNDeco/wall_collider.png" id="2_dupsd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dupsd"]
-size = Vector2(91, 67)
+size = Vector2(91, 41)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6686x"]
 texture = ExtResource("2_dupsd")
@@ -19,6 +19,9 @@ sources/1 = SubResource("TileSetAtlasSource_6686x")
 
 [node name="Basement" type="Node2D"]
 
+[node name="StairsSpawn" type="Marker2D" parent="."]
+position = Vector2(818, 420)
+
 [node name="AreaStairs" type="Area2D" parent="."]
 position = Vector2(803, 417)
 
@@ -29,7 +32,7 @@ rotation = 3.1415927
 texture = ExtResource("1_ajkbg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AreaStairs"]
-position = Vector2(12.5, -6.5)
+position = Vector2(12.5, -42.5)
 shape = SubResource("RectangleShape2D_dupsd")
 
 [node name="ColliderTiles" type="TileMapLayer" parent="."]

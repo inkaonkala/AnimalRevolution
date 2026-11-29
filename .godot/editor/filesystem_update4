@@ -1,4 +1,2 @@
-res://Scenes/Floors/3_CatFloor.tscn
-res://Scripts/main.gd
-res://Scenes/Main.tscn
 res://Scripts/floor_manager.gd
+res://Scenes/Main.tscn
