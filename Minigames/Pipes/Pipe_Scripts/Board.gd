@@ -453,7 +453,7 @@ func end_game(success: bool) -> void:
 		print("GAME OVER!")
 	
 	await get_tree().create_timer(2.5).timeout
-	get_tree().change_scene_to_file("res://Scenes/end_scene.tscn")
+	get_tree().change_scene_to_file("res://Minigames/Pipes/Pipe_Scenes/end_scene.tscn")
 	
 	
 func start_water_phase() -> void:

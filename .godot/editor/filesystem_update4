@@ -1,4 +1,9 @@
-res://Scenes/Floors/4th_floor.tscn
-res://Scenes/Floors/3_CatFloor.tscn
-res://Scenes/Floors/2th_floor.tscn
-res://Scenes/Floors/1_th_floor.tscn
+res://Scenes/pipe_game_window.tscn
+res://Scripts/pipe_game_window.gd
+res://Scenes/Main.tscn
+res://Scripts/main.gd
+res://Minigames/Pipes/Pipe_Scenes/open_scene.tscn
+res://Minigames/Pipes/Pipe_Scenes/main.tscn
+res://Minigames/Pipes/Pipe_Scripts/Board.gd
+res://Minigames/Pipes/Pipe_Scenes/end_scene.tscn
+res://Minigames/Pipes/Pipe_Scripts/end_scene.gd

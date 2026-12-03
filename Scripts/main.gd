@@ -13,6 +13,30 @@ var night_open := false
 var inventory := {}
 var invi_order := []
 
+#MINIGAME STUFF
+const PIPE_GAMEWIN = preload("res://Scenes/pipe_game_window.tscn")
+var pipe_gamewin: CanvasLayer = null
+
+func open_pipegame() -> void:
+	if is_instance_valid(pipe_gamewin):
+		return
+	pipe_gamewin = PIPE_GAMEWIN.instantiate()
+	add_child(pipe_gamewin)
+	
+	player.can_move = false
+	
+	pipe_gamewin.game_finished.connect(pipe_game_fin)
+
+func pipe_game_fin(success: bool) -> void:
+	player.can_move = true
+	pipe_gamewin = null
+	
+	if success:
+		print("BUBSY MOVES TO CELLAR")
+	else:
+		print("GAME FAIL")
+
+#MINIGAME END
 
 func _ready() -> void:
 	floor_manager.initialize()
@@ -22,6 +46,7 @@ func _ready() -> void:
 	night.continue_pressed.connect(close_night_report)
 
 	main_music.play()
+	#open_pipegame()
 
 
 func _process(_delta: float) -> void:
