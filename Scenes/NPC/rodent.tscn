@@ -8,6 +8,7 @@ size = Vector2(14, 21)
 
 [node name="Rodent" type="Area2D"]
 script = ExtResource("1_ni7lr")
+portrait_texture = ExtResource("2_gb78n")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 z_index = 2

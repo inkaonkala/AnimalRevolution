@@ -1,4 +1,4 @@
-[gd_scene load_steps=33 format=4 uid="uid://ckmu5j1jfg43k"]
+[gd_scene load_steps=36 format=4 uid="uid://ckmu5j1jfg43k"]
 
 [ext_resource type="Texture2D" uid="uid://b4qa0jkjn0kan" path="res://Assets/RoomNDeco/floor_test.png" id="1_6n4f2"]
 [ext_resource type="Texture2D" uid="uid://cc13py1wb2ctl" path="res://Assets/RoomNDeco/wall_collider.png" id="2_irvgt"]
@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://d2phau5y3ipav" path="res://Assets/Sheets/cat_more2.png" id="9_osq52"]
 [ext_resource type="Texture2D" uid="uid://b33kqoqtgv187" path="res://Assets/RoomNDeco/floor2.png" id="9_txt4t"]
 [ext_resource type="Texture2D" uid="uid://cvv0t0klrqrpv" path="res://Assets/RoomNDeco/floor1.png" id="10_i6s3l"]
+[ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="10_osq52"]
 [ext_resource type="PackedScene" uid="uid://b7t4pvgmytemb" path="res://Scenes/NPC/Dog.tscn" id="11_7e6xu"]
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="12_7hdgp"]
 [ext_resource type="PackedScene" uid="uid://duo6smjq7kw2j" path="res://Scenes/NPC/rodent.tscn" id="20_pqfgh"]
@@ -3546,6 +3547,21 @@ tile_size = Vector2i(32, 32)
 sources/0 = SubResource("TileSetAtlasSource_y62mm")
 sources/1 = SubResource("TileSetAtlasSource_ooc4q")
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l25rj"]
+texture = ExtResource("10_osq52")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_hysvy"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_l25rj")
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bboc2"]
 size = Vector2(57, 28)
 
@@ -3601,6 +3617,10 @@ offset_top = -585.0
 offset_right = 3922.0
 offset_bottom = 4864.0
 color = Color(0.7432157, 1, 0.9984322, 1)
+
+[node name="FrunitureCollider" type="TileMapLayer" parent="Tiles"]
+z_index = -5
+tile_set = SubResource("TileSet_hysvy")
 
 [node name="ElevatorSpawn" type="Marker2D" parent="."]
 position = Vector2(660, 630)
