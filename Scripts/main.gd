@@ -46,6 +46,7 @@ func _ready() -> void:
 	night.continue_pressed.connect(close_night_report)
 
 	main_music.play()
+	#Testminigame
 	#open_pipegame()
 
 

@@ -1,8 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://bw17vd6h2gnvw"]
+[gd_scene load_steps=3 format=3 uid="uid://bw17vd6h2gnvw"]
 
+[ext_resource type="Script" uid="uid://cny5snlatnt1i" path="res://Minigames/Pipes/Pipe_Scripts/open_scene.gd" id="1_ewchq"]
 [ext_resource type="Texture2D" uid="uid://ccrr21ka2vrv8" path="res://Minigames/Pipes/Pipe_Assets/pipe_alku.png" id="1_xtx2w"]
 
 [node name="Node2D" type="Node2D"]
+script = ExtResource("1_ewchq")
 
 [node name="TextureRect" type="TextureRect" parent="."]
 anchors_preset = 15

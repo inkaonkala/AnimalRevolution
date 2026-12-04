@@ -1,9 +1,6 @@
-res://Scenes/pipe_game_window.tscn
-res://Scripts/pipe_game_window.gd
-res://Scenes/Main.tscn
-res://Scripts/main.gd
 res://Minigames/Pipes/Pipe_Scenes/open_scene.tscn
-res://Minigames/Pipes/Pipe_Scenes/main.tscn
-res://Minigames/Pipes/Pipe_Scripts/Board.gd
-res://Minigames/Pipes/Pipe_Scenes/end_scene.tscn
+res://Minigames/Pipes/Pipe_Scripts/open_scene.gd
+res://Scripts/pipe_game_window.gd
+res://Scripts/main.gd
 res://Minigames/Pipes/Pipe_Scripts/end_scene.gd
+res://Minigames/Pipes/Pipe_Scripts/Board.gd

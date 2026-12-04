@@ -14,6 +14,7 @@ const CELL_SIZE := 32
 @onready var build_timer: Timer = $"../CanvasLayer/BuildTimer"
 @onready var time_label: Label = $"../CanvasLayer/TimeLabel"
 
+signal pipes_finished
 
 var start_pos: Vector2i
 var end_pos: Vector2i
@@ -453,7 +454,8 @@ func end_game(success: bool) -> void:
 		print("GAME OVER!")
 	
 	await get_tree().create_timer(2.5).timeout
-	get_tree().change_scene_to_file("res://Minigames/Pipes/Pipe_Scenes/end_scene.tscn")
+	pipes_finished.emit()
+	#get_tree().change_scene_to_file("res://Minigames/Pipes/Pipe_Scenes/end_scene.tscn")
 	
 	
 func start_water_phase() -> void:
