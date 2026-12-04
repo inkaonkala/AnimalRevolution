@@ -5155,6 +5155,7 @@ size = Vector2(57, 28)
 size = Vector2(48, 18)
 
 [node name="5thFloor" type="Node2D"]
+position = Vector2(-2055, 170)
 
 [node name="Tiles" type="Control" parent="."]
 layout_mode = 3

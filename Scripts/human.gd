@@ -9,10 +9,7 @@ enum State
 	TAGGED
 }
 
-@export var normal_tex: Texture2D
-@export var sleeping_tex: Texture2D
-@export var captured_tex: Texture2D
-@export var tagged_tex: Texture2D
+
 
 @export var speed := 35.0
 @export var hp := 5
@@ -129,6 +126,7 @@ func attack_player() -> void:
 	state =  State.DEFEDING
 	velocity = Vector2.ZERO
 	print("HUMAN attacks player!!")
+	sprite.play("attack")
 	
 	if player.has_method("take_damage"):
 		player.take_damage(attack_power)
@@ -168,12 +166,25 @@ func tag_for_factory() -> void:
 	
 		
 func update_image() -> void:
-	if state == State.CAPTURED and captured_tex:
-		sprite.texture = captured_tex
-	elif state == State.SLEEPING and sleeping_tex:
-		sprite.texture = sleeping_tex
-	elif state == State.TAGGED and tagged_tex:
-		sprite.texture = tagged_tex
-	elif normal_tex:
-		sprite.texture = normal_tex
+	if state == State.TAGGED:
+		sprite.play("tagged")
+
+	elif state == State.CAPTURED:
+		sprite.play("captured")
+
+#	elif state == State.SLEEPING:
+#		sprite.play("sleeping")
+
+	elif state == State.DEFEDING:
+		if sprite.animation != "attack":
+			sprite.play("idle")
+
+	elif state == State.ROAMING:
+		if velocity.length() > 0:
+			sprite.play("walk")
+		else:
+			sprite.play("idle")
+
+		if velocity.x != 0:
+			sprite.flip_h = velocity.x < 0
 			

@@ -1,10 +1,85 @@
-[gd_scene load_steps=5 format=3 uid="uid://bdjorjamabfwb"]
+[gd_scene load_steps=17 format=3 uid="uid://bdjorjamabfwb"]
 
 [ext_resource type="Script" uid="uid://g84w0ofilf1k" path="res://Scripts/human.gd" id="1_gjav3"]
+[ext_resource type="Texture2D" uid="uid://cgtfrqinxvwya" path="res://Assets/characters/humans/attack1.png" id="2_ju1vg"]
+[ext_resource type="Texture2D" uid="uid://cdgl3oyp3chqq" path="res://Assets/characters/humans/mestand1.png" id="2_xfw10"]
+[ext_resource type="Texture2D" uid="uid://cnaofubuda08d" path="res://Assets/characters/humans/attack2.png" id="3_ijb8d"]
+[ext_resource type="Texture2D" uid="uid://f1tsumqya0g4" path="res://Assets/characters/humans/mestand2.png" id="3_lresi"]
+[ext_resource type="Texture2D" uid="uid://b3ijtsju62tb8" path="res://Assets/characters/humans/mewalk1.png" id="4_ju1vg"]
+[ext_resource type="Texture2D" uid="uid://dyx2n0qorxbga" path="res://Assets/characters/humans/mewalk2.png" id="5_ijb8d"]
+[ext_resource type="Texture2D" uid="uid://di0ypku7wyq6g" path="res://Assets/characters/humans/cap1.png" id="5_tig32"]
+[ext_resource type="Texture2D" uid="uid://c4gc85lopukdu" path="res://Assets/characters/humans/mewalk3.png" id="6_qejbf"]
+[ext_resource type="Texture2D" uid="uid://b2702lgyaquym" path="res://Assets/characters/humans/cap2.png" id="6_wetsa"]
+[ext_resource type="Texture2D" uid="uid://c7yuvef4q3q6" path="res://Assets/characters/humans/cap1tag.png" id="9_lg48h"]
+[ext_resource type="Texture2D" uid="uid://cmm5jt17jqakv" path="res://Assets/characters/humans/cap2tag.png" id="10_3axyv"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qefdq"]
 radius = 12.0
 height = 62.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8b7ub"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ju1vg")
+}, {
+"duration": 1.31,
+"texture": ExtResource("3_ijb8d")
+}, {
+"duration": 1.21,
+"texture": ExtResource("4_ju1vg")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.81,
+"texture": ExtResource("5_tig32")
+}, {
+"duration": 2.31,
+"texture": ExtResource("6_wetsa")
+}],
+"loop": true,
+"name": &"captured",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.41,
+"texture": ExtResource("2_xfw10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_lresi")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.71,
+"texture": ExtResource("9_lg48h")
+}, {
+"duration": 2.11,
+"texture": ExtResource("10_3axyv")
+}],
+"loop": true,
+"name": &"tagged",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.41,
+"texture": ExtResource("4_ju1vg")
+}, {
+"duration": 1.21,
+"texture": ExtResource("5_ijb8d")
+}, {
+"duration": 1.31,
+"texture": ExtResource("6_qejbf")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gjav3"]
 size = Vector2(50, 75)
@@ -19,7 +94,10 @@ script = ExtResource("1_gjav3")
 position = Vector2(-1, 1)
 shape = SubResource("CapsuleShape2D_qefdq")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_8b7ub")
+animation = &"tagged"
+frame_progress = 0.33990082
 
 [node name="AttackArea" type="Area2D" parent="."]
 

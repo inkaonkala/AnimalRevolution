@@ -1,1 +1,2 @@
-res://Scenes/Floors/Basement.tscn
+res://Scenes/NPC/Human.tscn
+res://Scripts/human.gd
