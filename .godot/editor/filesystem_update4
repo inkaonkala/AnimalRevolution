@@ -1,14 +1,1 @@
-res://Minigames/Pipes/Pipe_Scenes/open_scene.tscn
-res://Minigames/Pipes/Pipe_Scripts/open_scene.gd
-res://Scripts/pipe_game_window.gd
-res://Scripts/main.gd
-res://Minigames/Pipes/Pipe_Scripts/end_scene.gd
-res://Minigames/Pipes/Pipe_Scripts/Board.gd
-res://Scenes/pipe_game_window.tscn
-res://Scenes/NPC/Cat.tscn
-res://Scenes/NPC/Fish.tscn
-res://Scenes/NPC/hamster.tscn
-res://Scenes/NPC/rodent.tscn
-res://Scenes/NPC/Turtle.tscn
-res://Scripts/floor_manager.gd
-res://Scripts/animals/hamster.gd
+res://Scenes/Floors/Basement.tscn

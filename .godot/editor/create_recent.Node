@@ -1,12 +1,12 @@
+TileMapLayer
+Node2D
 PanelContainer
 CenterContainer
 SubViewport
 SubViewportContainer
 Panel
 CanvasLayer
-TileMapLayer
 Marker2D
-Node2D
 Node
 ColorRect
 HBoxContainer
