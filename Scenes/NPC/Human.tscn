@@ -45,10 +45,10 @@ animations = [{
 "speed": 5.0
 }, {
 "frames": [{
-"duration": 2.41,
+"duration": 6.41,
 "texture": ExtResource("2_xfw10")
 }, {
-"duration": 1.0,
+"duration": 0.91,
 "texture": ExtResource("3_lresi")
 }],
 "loop": true,
@@ -96,8 +96,8 @@ shape = SubResource("CapsuleShape2D_qefdq")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="."]
 sprite_frames = SubResource("SpriteFrames_8b7ub")
-animation = &"tagged"
-frame_progress = 0.33990082
+animation = &"idle"
+frame_progress = 0.8193785
 
 [node name="AttackArea" type="Area2D" parent="."]
 

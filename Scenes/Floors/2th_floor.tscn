@@ -1,4 +1,4 @@
-[gd_scene load_steps=37 format=4 uid="uid://ciaqu6buaqm1t"]
+[gd_scene load_steps=38 format=4 uid="uid://ciaqu6buaqm1t"]
 
 [ext_resource type="Texture2D" uid="uid://cc13py1wb2ctl" path="res://Assets/RoomNDeco/wall_collider.png" id="1_2pd0q"]
 [ext_resource type="Texture2D" uid="uid://cqlyjnpp34xxm" path="res://Assets/RoomNDeco/floor2_wall1.png" id="2_yuryy"]
@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="11_dyicv"]
 [ext_resource type="Texture2D" uid="uid://ct4paju1dreaj" path="res://Assets/Sheets/TVs.png" id="11_ohp17"]
 [ext_resource type="Texture2D" uid="uid://dpy4wyc1oojfq" path="res://Assets/RoomNDeco/elevator.png" id="12_jdc27"]
+[ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="16_4tler"]
 [ext_resource type="PackedScene" uid="uid://duo6smjq7kw2j" path="res://Scenes/NPC/rodent.tscn" id="20_paubn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bboc2"]
@@ -4916,3 +4917,23 @@ cat_name = "Leonore"
 z_index = 14
 position = Vector2(2475, 262)
 cat_name = "Milly"
+
+[node name="Humans" type="Node2D" parent="NPC"]
+
+[node name="Human2" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(2691, 205)
+
+[node name="Human3" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(-323, 315)
+
+[node name="Human4" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(-451, 960)
+
+[node name="Human5" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(2758, 981)
+
+[node name="Human6" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(2281, 2086)
+
+[node name="Human" parent="NPC/Humans" instance=ExtResource("16_4tler")]
+position = Vector2(1310, 149)

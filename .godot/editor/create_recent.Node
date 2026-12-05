@@ -1,6 +1,6 @@
+Node2D
 AnimatedSprite2D
 TileMapLayer
-Node2D
 PanelContainer
 CenterContainer
 SubViewport
@@ -12,4 +12,3 @@ Node
 ColorRect
 HBoxContainer
 Label
-TextureRect

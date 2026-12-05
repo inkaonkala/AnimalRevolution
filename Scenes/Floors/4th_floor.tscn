@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=4 uid="uid://ckmu5j1jfg43k"]
+[gd_scene load_steps=37 format=4 uid="uid://ckmu5j1jfg43k"]
 
 [ext_resource type="Texture2D" uid="uid://b4qa0jkjn0kan" path="res://Assets/RoomNDeco/floor_test.png" id="1_6n4f2"]
 [ext_resource type="Texture2D" uid="uid://cc13py1wb2ctl" path="res://Assets/RoomNDeco/wall_collider.png" id="2_irvgt"]
@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="10_osq52"]
 [ext_resource type="PackedScene" uid="uid://b7t4pvgmytemb" path="res://Scenes/NPC/Dog.tscn" id="11_7e6xu"]
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="12_7hdgp"]
+[ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="16_y62mm"]
 [ext_resource type="PackedScene" uid="uid://duo6smjq7kw2j" path="res://Scenes/NPC/rodent.tscn" id="20_pqfgh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pqfgh"]
@@ -3685,3 +3686,23 @@ cat_name = "Pepper"
 [node name="Cat3" parent="NPC" instance=ExtResource("12_7hdgp")]
 position = Vector2(3063, 2704)
 cat_name = "Salt"
+
+[node name="Humans" type="Node2D" parent="NPC"]
+
+[node name="Human2" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(2435, 434)
+
+[node name="Human3" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(-350, 550)
+
+[node name="Human4" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(-27, 960)
+
+[node name="Human5" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(2879, 1526)
+
+[node name="Human6" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(2940, 2739)
+
+[node name="Human" parent="NPC/Humans" instance=ExtResource("16_y62mm")]
+position = Vector2(731, 122)

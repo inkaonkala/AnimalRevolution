@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=4 uid="uid://bc6ou37n0x6el"]
+[gd_scene load_steps=37 format=4 uid="uid://bc6ou37n0x6el"]
 
 [ext_resource type="Texture2D" uid="uid://fy7wp51x2yif" path="res://Assets/RoomNDeco/cat_wall1.png" id="2_2ew4y"]
 [ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="2_7dwv7"]
@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://btdgm2oleicq5" path="res://Assets/Sheets/Floors_4_3_1.png" id="9_gnoqy"]
 [ext_resource type="Texture2D" uid="uid://c6ju1imcq78n4" path="res://Assets/Sheets/catmore3.png" id="10_udgvv"]
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="12_5u5dx"]
+[ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="15_s6grk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cuuuw"]
 texture = ExtResource("4_dgaro")
@@ -5354,3 +5355,23 @@ cat_name = "John(0)"
 [node name="Dog" parent="NPC" instance=ExtResource("9_cuuuw")]
 position = Vector2(2601, 265)
 dog_name = "Samson"
+
+[node name="Humans" type="Node2D" parent="NPC"]
+
+[node name="Human2" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(3239, 181)
+
+[node name="Human3" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(82, 45)
+
+[node name="Human4" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(-303, 1199)
+
+[node name="Human5" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(2925, 1531)
+
+[node name="Human6" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(2407, 3589)
+
+[node name="Human" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
+position = Vector2(1710, 200)

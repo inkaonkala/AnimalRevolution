@@ -1,4 +1,4 @@
-[gd_scene load_steps=54 format=4 uid="uid://ta717pvkxahs"]
+[gd_scene load_steps=50 format=4 uid="uid://ta717pvkxahs"]
 
 [ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="2_6jniv"]
 [ext_resource type="Texture2D" uid="uid://ep84bw43rbmw" path="res://Assets/RoomNDeco/dog_wall1.png" id="2_a3iq5"]
@@ -10,15 +10,11 @@
 [ext_resource type="Texture2D" uid="uid://b33kqoqtgv187" path="res://Assets/RoomNDeco/floor2.png" id="4_8kq4b"]
 [ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="5_6riwa"]
 [ext_resource type="Texture2D" uid="uid://dpy4wyc1oojfq" path="res://Assets/RoomNDeco/elevator.png" id="5_jde7c"]
-[ext_resource type="Texture2D" uid="uid://brmx71cocugql" path="res://Assets/characters/human.png" id="6_66ty1"]
 [ext_resource type="Texture2D" uid="uid://uupvwb7nj8ge" path="res://Assets/RoomNDeco/buildingSide.png" id="6_a3iq5"]
-[ext_resource type="Texture2D" uid="uid://d1jsgvyolfx1a" path="res://Assets/characters/human_sleep.png" id="7_2g8k7"]
 [ext_resource type="Texture2D" uid="uid://qo4cvvs4u5jl" path="res://Assets/Sheets/dogmore1.png" id="7_msvxh"]
 [ext_resource type="Texture2D" uid="uid://crgjm201l3m48" path="res://Assets/RoomNDeco/Deco/bathroom/bathroom1.png" id="7_r7dl1"]
-[ext_resource type="Texture2D" uid="uid://c84f6ly8b2ygl" path="res://Assets/characters/human_captured.png" id="8_2rgad"]
 [ext_resource type="Texture2D" uid="uid://c3gbhwg337t38" path="res://Assets/Sheets/furniture1.png" id="8_nqr7x"]
 [ext_resource type="Texture2D" uid="uid://ct4paju1dreaj" path="res://Assets/Sheets/TVs.png" id="9_6jniv"]
-[ext_resource type="Texture2D" uid="uid://b145sp8tradn4" path="res://Assets/characters/human_tagged.png" id="9_66ty1"]
 [ext_resource type="Texture2D" uid="uid://cfgf6b4gxkuod" path="res://Assets/RoomNDeco/Deco/kitchen/kitchen1.png" id="9_msvxh"]
 [ext_resource type="PackedScene" uid="uid://d1jk0i0cnkefw" path="res://Scenes/InteractionTile.tscn" id="12_h4037"]
 [ext_resource type="Texture2D" uid="uid://d3gaq4bw3seg3" path="res://Assets/Sheets/dog_extra.png" id="14_j0sml"]
@@ -5403,26 +5399,12 @@ open_every_x_days = 6
 
 [node name="NPC" type="Node2D" parent="."]
 
-[node name="Human2" parent="NPC" instance=ExtResource("5_6riwa")]
-position = Vector2(2435, 434)
-normal_tex = ExtResource("6_66ty1")
-sleeping_tex = ExtResource("7_2g8k7")
-captured_tex = ExtResource("8_2rgad")
-tagged_tex = ExtResource("9_66ty1")
-
 [node name="Cat" parent="NPC" instance=ExtResource("26_r7dl1")]
 z_index = 14
 position = Vector2(-414, 1359)
 cat_name = "Percival(1)"
 floorspawn_index = 1
 therapyspaw_i = 1
-
-[node name="Human" parent="NPC" instance=ExtResource("5_6riwa")]
-position = Vector2(731, 122)
-normal_tex = ExtResource("6_66ty1")
-sleeping_tex = ExtResource("7_2g8k7")
-captured_tex = ExtResource("8_2rgad")
-tagged_tex = ExtResource("9_66ty1")
 
 [node name="Dog" parent="NPC" instance=ExtResource("23_eufh8")]
 z_index = 11
@@ -5435,3 +5417,23 @@ dog_name = "Charles"
 
 [node name="Fish" parent="NPC" instance=ExtResource("29_h4037")]
 position = Vector2(1159, 864)
+
+[node name="Humans" type="Node2D" parent="NPC"]
+
+[node name="Human2" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(2435, 434)
+
+[node name="Human3" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(-350, 550)
+
+[node name="Human4" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(-27, 960)
+
+[node name="Human5" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(2879, 1526)
+
+[node name="Human6" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(2940, 2739)
+
+[node name="Human" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
+position = Vector2(731, 122)
