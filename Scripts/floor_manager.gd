@@ -194,6 +194,10 @@ func set_floor_active(node: Node, enabled: bool) -> void:
 	if node is AnimalBase:
 		node.visible = enabled
 
+	if node.is_in_group("humans"):
+		node.set_active(enabled)
+		return
+		
 	if node is CollisionShape2D:
 		node.disabled = not enabled
 

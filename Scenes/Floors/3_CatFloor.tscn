@@ -1,4 +1,4 @@
-[gd_scene load_steps=37 format=4 uid="uid://bc6ou37n0x6el"]
+[gd_scene load_steps=39 format=4 uid="uid://bc6ou37n0x6el"]
 
 [ext_resource type="Texture2D" uid="uid://fy7wp51x2yif" path="res://Assets/RoomNDeco/cat_wall1.png" id="2_2ew4y"]
 [ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="2_7dwv7"]
@@ -15,6 +15,8 @@
 [ext_resource type="Texture2D" uid="uid://c6ju1imcq78n4" path="res://Assets/Sheets/catmore3.png" id="10_udgvv"]
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="12_5u5dx"]
 [ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="15_s6grk"]
+[ext_resource type="PackedScene" uid="uid://d1jk0i0cnkefw" path="res://Scenes/InteractionTile.tscn" id="16_mgq0b"]
+[ext_resource type="Texture2D" uid="uid://53sa7ry1871u" path="res://Assets/Collectables/pipe.png" id="17_mgq0b"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cuuuw"]
 texture = ExtResource("4_dgaro")
@@ -5375,3 +5377,95 @@ position = Vector2(2407, 3589)
 
 [node name="Human" parent="NPC/Humans" instance=ExtResource("15_s6grk")]
 position = Vector2(1710, 200)
+
+[node name="Items" type="Node2D" parent="."]
+
+[node name="Pipes" type="Node2D" parent="Items"]
+
+[node name="Pipe1" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(1963, 418)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe2" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(402, 350)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe3" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(610, 881)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe4" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(630, 1192)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe5" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(2807, 895)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe6" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(2541, 1018)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe7" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(2566, 2726)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Pipe8" parent="Items/Pipes" instance=ExtResource("16_mgq0b")]
+position = Vector2(3082, 2741)
+loot_table = Array[Dictionary]([{
+"item_id": "pipe",
+"texture": ExtResource("17_mgq0b"),
+"weight": 10
+}])
+reset_mode = 1
+set_day = 1
+
+[node name="Seeds" type="Node2D" parent="Items"]
+
+[node name="Seed" parent="Items/Seeds" instance=ExtResource("16_mgq0b")]
+position = Vector2(-89, 554)
+
+[node name="Seed2" parent="Items/Seeds" instance=ExtResource("16_mgq0b")]
+position = Vector2(2489, 122)

@@ -34,6 +34,7 @@ var attack_cooldown := 0.0
 var player = null
 
 func _ready() -> void:
+	add_to_group("humans")
 	randomize()
 	attack_area.body_entered.connect(attackarea_entered)
 	attack_area.body_exited.connect(attackarea_exited)
@@ -136,6 +137,7 @@ func become_captured() -> void:
 	captured = true
 	state = State.CAPTURED
 	velocity = Vector2.ZERO
+	
 	update_image()
 	collision_shape.disabled = true
 	print("Human captured!")
@@ -187,4 +189,31 @@ func update_image() -> void:
 
 		if velocity.x != 0:
 			sprite.flip_h = velocity.x < 0
+			
+#FLOOR ACTIVATION
+
+func set_active(enabled: bool) -> void:
+	visible = enabled
+
+	set_physics_process(enabled)
+	set_process(enabled)
+
+	velocity = Vector2.ZERO
+
+	player_near = false
+	player_in_attack_area = false
+	player = null
+
+	collision_shape.set_deferred("disabled", not enabled or captured)
+
+	attack_area.set_deferred("monitoring", enabled and not captured)
+	attack_area.set_deferred("monitorable", enabled and not captured)
+
+	interact_area.set_deferred("monitoring", enabled)
+	interact_area.set_deferred("monitorable", enabled)
+
+	if enabled:
+		update_image()
+	else:
+		sprite.pause()
 			

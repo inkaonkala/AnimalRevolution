@@ -75,7 +75,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i3pqv"]
-size = Vector2(45.75, 41.5)
+size = Vector2(53.750008, 49.000004)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
 size = Vector2(29, 20)
@@ -93,8 +93,8 @@ sprite_frames = SubResource("SpriteFrames_vgqql")
 animation = &"interact"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-5.874998, 3.2500005)
-scale = Vector2(0.99999994, 0.99999994)
+position = Vector2(-5.6249976, -0.50000215)
+scale = Vector2(0.99999976, 0.99999976)
 shape = SubResource("RectangleShape2D_i3pqv")
 debug_color = Color(0.012692624, 0.0030203839, 0.018063545, 0.41960785)
 
@@ -103,6 +103,7 @@ zoom = Vector2(2.2, 2.2)
 position_smoothing_enabled = true
 
 [node name="AttackArea" type="Area2D" parent="."]
+position = Vector2(-6.2499995, -3.7499995)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
 position = Vector2(-17.5, -6)
