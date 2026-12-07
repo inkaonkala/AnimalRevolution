@@ -1,5 +1,0 @@
-res://Scenes/player.tscn
-res://Scenes/NPC/Human.tscn
-res://Scripts/human.gd
-res://Scripts/floor_manager.gd
-res://Scenes/Floors/3_CatFloor.tscn
