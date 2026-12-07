@@ -17,7 +17,7 @@
 radius = 12.0
 height = 62.0
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_8b7ub"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_tig32"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -95,9 +95,8 @@ position = Vector2(-1, 1)
 shape = SubResource("CapsuleShape2D_qefdq")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_8b7ub")
+sprite_frames = SubResource("SpriteFrames_tig32")
 animation = &"idle"
-frame_progress = 0.8193785
 
 [node name="AttackArea" type="Area2D" parent="."]
 

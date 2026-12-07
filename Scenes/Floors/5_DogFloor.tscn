@@ -1,4 +1,4 @@
-[gd_scene load_steps=50 format=4 uid="uid://ta717pvkxahs"]
+[gd_scene load_steps=64 format=4 uid="uid://ta717pvkxahs"]
 
 [ext_resource type="Texture2D" uid="uid://31bpdk30v3s2" path="res://Assets/RoomNDeco/growspot_test.png" id="2_6jniv"]
 [ext_resource type="Texture2D" uid="uid://ep84bw43rbmw" path="res://Assets/RoomNDeco/dog_wall1.png" id="2_a3iq5"]
@@ -25,8 +25,21 @@
 [ext_resource type="Texture2D" uid="uid://53sa7ry1871u" path="res://Assets/Collectables/pipe.png" id="19_pncfg"]
 [ext_resource type="PackedScene" uid="uid://b7t4pvgmytemb" path="res://Scenes/NPC/Dog.tscn" id="23_eufh8"]
 [ext_resource type="PackedScene" uid="uid://cubpskpjbnhkq" path="res://Scenes/NPC/Cat.tscn" id="26_r7dl1"]
+[ext_resource type="Texture2D" uid="uid://cgtfrqinxvwya" path="res://Assets/characters/humans/attack1.png" id="28_av48v"]
 [ext_resource type="PackedScene" uid="uid://hm3q3v5kw6kc" path="res://Scenes/PickUpStuff.tscn" id="28_pncfg"]
+[ext_resource type="Texture2D" uid="uid://cnaofubuda08d" path="res://Assets/characters/humans/attack2.png" id="29_c16rq"]
 [ext_resource type="PackedScene" uid="uid://c0kcdv4ownhlr" path="res://Scenes/NPC/Fish.tscn" id="29_h4037"]
+[ext_resource type="Texture2D" uid="uid://b3ijtsju62tb8" path="res://Assets/characters/humans/mewalk1.png" id="30_v3xgs"]
+[ext_resource type="Texture2D" uid="uid://di0ypku7wyq6g" path="res://Assets/characters/humans/cap1.png" id="31_uo18c"]
+[ext_resource type="Texture2D" uid="uid://b2702lgyaquym" path="res://Assets/characters/humans/cap2.png" id="32_tsopn"]
+[ext_resource type="Texture2D" uid="uid://4tm31odt7eb4" path="res://Assets/characters/humans/human1stand1.png" id="33_wd1mh"]
+[ext_resource type="Texture2D" uid="uid://d2ffx87e4jq8p" path="res://Assets/characters/humans/human1stand2.png" id="34_3jm2c"]
+[ext_resource type="Texture2D" uid="uid://c7yuvef4q3q6" path="res://Assets/characters/humans/cap1tag.png" id="35_m3fm4"]
+[ext_resource type="Texture2D" uid="uid://cmm5jt17jqakv" path="res://Assets/characters/humans/cap2tag.png" id="36_tn41h"]
+[ext_resource type="Texture2D" uid="uid://dh16dc32q35hw" path="res://Assets/characters/humans/hum1walk1.png" id="37_hnb5u"]
+[ext_resource type="Texture2D" uid="uid://cucjpub7ipiak" path="res://Assets/characters/humans/hum1walk2.png" id="38_7k7im"]
+[ext_resource type="Texture2D" uid="uid://di407h5jtb53h" path="res://Assets/characters/humans/hum1walk3.png" id="39_6lfy2"]
+[ext_resource type="Texture2D" uid="uid://c7ogx4nikixe6" path="res://Assets/characters/humans/hum1walk4.png" id="40_h5ih1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x0c33"]
 texture = ExtResource("2_lw74p")
@@ -5150,6 +5163,73 @@ size = Vector2(57, 28)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lw74p"]
 size = Vector2(48, 18)
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_bbms5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_av48v")
+}, {
+"duration": 1.31,
+"texture": ExtResource("29_c16rq")
+}, {
+"duration": 1.21,
+"texture": ExtResource("30_v3xgs")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.81,
+"texture": ExtResource("31_uo18c")
+}, {
+"duration": 2.31,
+"texture": ExtResource("32_tsopn")
+}],
+"loop": true,
+"name": &"captured",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 2.41,
+"texture": ExtResource("33_wd1mh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_3jm2c")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.71,
+"texture": ExtResource("35_m3fm4")
+}, {
+"duration": 2.11,
+"texture": ExtResource("36_tn41h")
+}],
+"loop": true,
+"name": &"tagged",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.41,
+"texture": ExtResource("37_hnb5u")
+}, {
+"duration": 1.41,
+"texture": ExtResource("38_7k7im")
+}, {
+"duration": 1.51,
+"texture": ExtResource("39_6lfy2")
+}, {
+"duration": 1.51,
+"texture": ExtResource("40_h5ih1")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
 [node name="5thFloor" type="Node2D"]
 position = Vector2(-2055, 170)
 
@@ -5426,6 +5506,10 @@ position = Vector2(2435, 434)
 [node name="Human3" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
 position = Vector2(-350, 550)
 
+[node name="Sprite2D" parent="NPC/Humans/Human3" index="1"]
+sprite_frames = SubResource("SpriteFrames_bbms5")
+animation = &"walk"
+
 [node name="Human4" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
 position = Vector2(-27, 960)
 
@@ -5437,3 +5521,5 @@ position = Vector2(2940, 2739)
 
 [node name="Human" parent="NPC/Humans" instance=ExtResource("5_6riwa")]
 position = Vector2(731, 122)
+
+[editable path="NPC/Humans/Human3"]
