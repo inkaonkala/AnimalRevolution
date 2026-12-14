@@ -137,7 +137,6 @@ func become_captured() -> void:
 	captured = true
 	state = State.CAPTURED
 	velocity = Vector2.ZERO
-	a
 	update_image()
 	collision_shape.disabled = true
 	print("Human captured!")
