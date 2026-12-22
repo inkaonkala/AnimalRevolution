@@ -6,6 +6,8 @@ var dog_found := false
 var tagging_unlocked := false
 var bottle_full := false
 
+var player_collapsed := false
+
 var meat := 0
 var butschered_lastnight := 0
 var money := 0
@@ -26,8 +28,14 @@ func register_tagged_humans(human: Node) -> void:
 	print("Registered tagged human. Count: ", tagged_humans.size())
 
 	
-func process_nigt() -> void:
+func process_nigt(collapsed: bool = false) -> void:
+	player_collapsed = collapsed
 	butschered_lastnight = 0
+	
+	if collapsed:
+		print("Player collaps, no production this night!")
+		return
+		
 	var finished_humans := []
 	
 	for human_data in tagged_humans:

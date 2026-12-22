@@ -1398,7 +1398,7 @@ position = Vector2(507, 321)
 
 [node name="plantAreas" type="Node2D" parent="."]
 z_index = 3
-position = Vector2(-2, 0)
+position = Vector2(-3, 1)
 
 [node name="pot1" type="Node2D" parent="plantAreas"]
 position = Vector2(-1, -2)

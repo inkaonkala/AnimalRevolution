@@ -47,6 +47,9 @@ func _process(_delta: float) -> void:
 
 	if elevator_popup.visible:
 		return
+	
+	if player.is_collapsing:
+		return
 
 	if Input.is_action_just_pressed("interact"):
 		if near_stairs:
@@ -58,6 +61,9 @@ func _process(_delta: float) -> void:
 func spawn_player(spawn_name: String) -> void:
 	var spawn_point = current_floor.get_node(spawn_name)
 	player.global_position = spawn_point.global_position
+	
+func return_player_home() -> void:
+	change_floor("FifthFloor", "FirstSpawn")
 
 
 func update_floor_ui() -> void:

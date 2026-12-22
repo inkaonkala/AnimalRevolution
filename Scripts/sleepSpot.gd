@@ -7,7 +7,10 @@ func _ready() -> void:
 	body_exited.connect(body_exit)
 
 func _process(_delta: float) -> void:
-	if player_inside and Input.is_action_just_pressed("interact"):
+	if not player_inside:
+		return
+
+	if Input.is_action_just_pressed("interact"):
 		sleep_until_morning()
 
 func body_enter(body: Node) -> void:
@@ -18,15 +21,15 @@ func body_exit(body: Node) -> void:
 	if body.name == "Player":
 		player_inside = false
 
-func sleep_until_morning() -> void:
-	GameState.process_nigt()
-	
+func sleep_until_morning(collapsed: bool = false) -> void:	
+	GameState.process_nigt(collapsed)
+
 	DayCycle.current_time = DayCycle.ToD.MORNING
 	DayCycle.day_nmb += 1
 	DayCycle.timer = 0.0
+	DayCycle.night_finished = false
+
 	print("It's a Morning! Day number: ", DayCycle.day_nmb)
-	print("Meat produced last night: ", GameState.butschered_lastnight)
-	
 
 	DayCycle.new_day.emit(DayCycle.day_nmb)
 	DayCycle.time_changed.emit(DayCycle.get_time())
