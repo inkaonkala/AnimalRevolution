@@ -186,17 +186,17 @@ item_tex = ExtResource("7_346fj")
 
 [node name="Seed2" parent="FloorContainer/FifthFloor" instance=ExtResource("6_2w5on")]
 z_index = 9
-position = Vector2(104, 196)
+position = Vector2(791, 378)
 item_tex = ExtResource("7_346fj")
 
 [node name="Seed3" parent="FloorContainer/FifthFloor" instance=ExtResource("6_2w5on")]
 z_index = 9
-position = Vector2(1207, 925)
+position = Vector2(1169, 997)
 item_tex = ExtResource("7_346fj")
 
 [node name="Bottle1" parent="FloorContainer/FifthFloor" instance=ExtResource("6_2w5on")]
 z_index = 9
-position = Vector2(571, 672)
+position = Vector2(1093, 85)
 item_id = "bottle"
 item_tex = ExtResource("8_0sclb")
 
@@ -285,7 +285,6 @@ position = Vector2(956, 86)
 scale = Vector2(0.5, 0.5)
 
 [node name="NightManager" type="CanvasLayer" parent="."]
-visible = false
 
 [node name="Night" parent="NightManager" instance=ExtResource("12_grg3l")]
 
