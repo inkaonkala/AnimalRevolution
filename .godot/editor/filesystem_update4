@@ -1,2 +1,2 @@
-res://Scenes/player.tscn
-res://Scripts/Player.gd
+res://Scenes/InteractionTile.tscn
+res://Scenes/Main.tscn

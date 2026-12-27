@@ -6,7 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://c0l364a426kp5" path="res://Assets/Sounds/pop-94319.mp3" id="4_1p0hb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_41vlg"]
-size = Vector2(32, 28)
+size = Vector2(78, 78)
 
 [node name="InteractionTile" type="Area2D"]
 script = ExtResource("1_41vlg")
