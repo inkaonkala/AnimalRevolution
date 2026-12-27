@@ -1,9 +1,8 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1798369908
+::res://::1798370109
 icon.svg::CompressedTexture2D::6591034252678938188::1795198716::1795198716::1::::<><><>0<>0<>22621e0f0c2036f90bae6eccb798ae8f<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 README.md::TextFile::-1::1795198716::0::1::::<><><>0<>0<><>::
-::res://Assets/::1798369798
-dogmore1.png::CompressedTexture2D::2432081553909354260::1798369794::1798369798::1::::<><><>0<>0<>2077be250dfdcebc0f43f5edf1df7c57<>res://.godot/imported/dogmore1.png-f89cf8418fed2562a23277957bf36169.ctex::
+::res://Assets/::1798370109
 ::res://Assets/characters/::1797935787
 aqua.png::CompressedTexture2D::3990299593427891418::1795198716::1795198716::1::::<><><>0<>0<>25125627dfe7ceb93ec02b2ad916d48e<>res://.godot/imported/aqua.png-e647aa96276447b9dcd530b7b24be24f.ctex::
 bunny2.png::CompressedTexture2D::5129954805588728949::1795198716::1795198716::1::::<><><>0<>0<>73a990a3465abd84c784bdb4d29d4f0d<>res://.godot/imported/bunny2.png-7e82a58c38b519f834a7c495669be723.ctex::
@@ -231,7 +230,7 @@ kasvi3.png::CompressedTexture2D::2484529528954492239::1795198716::1795198716::1:
 kasvi4.png::CompressedTexture2D::991931735015861185::1795198716::1795198716::1::::<><><>0<>0<>38fc4a4883f34783873d427b79b175ac<>res://.godot/imported/kasvi4.png-1df8ca670cc993a7325b033b44a64c0b.ctex::
 kasvi5.png::CompressedTexture2D::9125282489576855496::1795198716::1795198716::1::::<><><>0<>0<>0cd8491623789d14c9e291fecc1ed584<>res://.godot/imported/kasvi5.png-b42732bf905be9406ca275946a7c032b.ctex::
 whitechic.png::CompressedTexture2D::443625937014365986::1795198716::1795198716::1::::<><><>0<>0<>4687d7f6a3b1d3a20e43efc2b6bfda4a<>res://.godot/imported/whitechic.png-7d9097e087ddc562710c88a6fc3e39d8.ctex::
-::res://Assets/Sheets/::1798369883
+::res://Assets/Sheets/::1798370109
 4_3_1Floors.png::CompressedTexture2D::5558638494539956502::1795198716::1795198716::1::::<><><>0<>0<>967f03742d92456a73e521616ebddcbf<>res://.godot/imported/4_3_1Floors.png-c3c3b24fbcc97624d22722c2984496b0.ctex::
 5_2Floors.png::CompressedTexture2D::268928381008455936::1795198716::1795198716::1::::<><><>0<>0<>a2c7d87f3370a0ac33ad976cde384e51<>res://.godot/imported/5_2Floors.png-5d781302eb59759d270b78cebd8f987e.ctex::
 catmore1.png::CompressedTexture2D::3568041636299506491::1796373032::1796373032::1::::<><><>0<>0<>351cdeb4be87ebaafff941920eb45f4b<>res://.godot/imported/catmore1.png-8c5fd461d479410dc69a3252aa537e87.ctex::
@@ -239,6 +238,7 @@ catmore3.png::CompressedTexture2D::6968536129286603291::1796373032::1796373032::
 cat_extra.png::CompressedTexture2D::4062115594203951641::1796373032::1796291551::1::::<><><>0<>0<>539941d4131bfb7de463ceb14e585910<>res://.godot/imported/cat_extra.png-e37dad156ca82a258840356a6ea2312d.ctex::
 cat_more2.png::CompressedTexture2D::9085752612505774161::1796373032::1796373032::1::::<><><>0<>0<>539bb8c4ec7ad552e04a478d74122bdc<>res://.godot/imported/cat_more2.png-5638c554232d87812d780cd795fdb8ce.ctex::
 dogmore1.png::CompressedTexture2D::1153688287432050469::1798369883::1798369883::1::::<><><>0<>0<>01090d6c054159415890845d63a0e6ff<>res://.godot/imported/dogmore1.png-775462ca1a238264ec27dd31088a47e1.ctex::
+dogmore3.png::CompressedTexture2D::2432081553909354260::1798369794::1798370110::1::::<><><>0<>0<>1b76281224682fe2ecf96c2be9596387<>res://.godot/imported/dogmore3.png-1047ebf001c5872073eb187b85fe5273.ctex::
 dog_extra.png::CompressedTexture2D::9136966037930714568::1795198716::1795198716::1::::<><><>0<>0<>6fa5a45195907828aac66c9d294e286c<>res://.godot/imported/dog_extra.png-27da0b9b36753952d17e2bc948de8b87.ctex::
 Floors_4_3_1.png::CompressedTexture2D::3726589017824521254::1795198716::1795198716::1::::<><><>0<>0<>30e0a9eda1563c659b34ac8a50b5052c<>res://.godot/imported/Floors_4_3_1.png-481e7b4b1a206b63a0cc9095f0b702b9.ctex::
 Floors_5_2.png::CompressedTexture2D::5397525471111700537::1795198716::1795198716::1::::<><><>0<>0<>e77d41fcd767f8a6c45bec256457b5c8<>res://.godot/imported/Floors_5_2.png-e4b283db2492cb749a0ede4a99e47ead.ctex::
