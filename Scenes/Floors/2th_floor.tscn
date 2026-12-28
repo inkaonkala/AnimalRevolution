@@ -1,4 +1,4 @@
-[gd_scene load_steps=39 format=4 uid="uid://ciaqu6buaqm1t"]
+[gd_scene load_steps=43 format=4 uid="uid://ciaqu6buaqm1t"]
 
 [ext_resource type="Texture2D" uid="uid://cc13py1wb2ctl" path="res://Assets/RoomNDeco/wall_collider.png" id="1_2pd0q"]
 [ext_resource type="Texture2D" uid="uid://cqlyjnpp34xxm" path="res://Assets/RoomNDeco/floor2_wall1.png" id="2_yuryy"]
@@ -16,7 +16,11 @@
 [ext_resource type="Texture2D" uid="uid://dpy4wyc1oojfq" path="res://Assets/RoomNDeco/elevator.png" id="12_jdc27"]
 [ext_resource type="PackedScene" uid="uid://bdjorjamabfwb" path="res://Scenes/NPC/Human.tscn" id="16_4tler"]
 [ext_resource type="PackedScene" uid="uid://d1jk0i0cnkefw" path="res://Scenes/InteractionTile.tscn" id="17_5ss2y"]
+[ext_resource type="Texture2D" uid="uid://vkwxjbiwxg7i" path="res://Assets/Collectables/kukka1seed.png" id="18_ii5k6"]
+[ext_resource type="Texture2D" uid="uid://b4sld2pybl77o" path="res://Assets/Collectables/kukka2seed.png" id="19_1sq1y"]
 [ext_resource type="PackedScene" uid="uid://duo6smjq7kw2j" path="res://Scenes/NPC/rodent.tscn" id="20_paubn"]
+[ext_resource type="Texture2D" uid="uid://cxbxfhvrof4ag" path="res://Assets/Collectables/ballB.png" id="20_tcfci"]
+[ext_resource type="Texture2D" uid="uid://buwfcwtpwk6su" path="res://Assets/Collectables/munaseed.png" id="21_8j30e"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bboc2"]
 size = Vector2(57, 28)
@@ -4949,5 +4953,110 @@ set_day = 2
 
 [node name="InteractionTile2" parent="Items" instance=ExtResource("17_5ss2y")]
 position = Vector2(-273, 369)
+loot_table = Array[Dictionary]([{
+"item_id": "flower1_seed",
+"texture": ExtResource("18_ii5k6"),
+"weight": 10
+}, {
+"item_id": "flower2_seed",
+"texture": ExtResource("19_1sq1y"),
+"weight": 10
+}, {
+"item_id": "carrot_seed",
+"texture": ExtResource("20_tcfci"),
+"weight": 10
+}, {
+"item_id": "eggplant_seed",
+"texture": ExtResource("21_8j30e"),
+"weight": 5
+}])
 reset_mode = 2
+set_day = 4
+
+[node name="InteractionTile3" parent="Items" instance=ExtResource("17_5ss2y")]
+position = Vector2(-237, 559)
+loot_table = Array[Dictionary]([{
+"item_id": "flower1_seed",
+"texture": ExtResource("18_ii5k6"),
+"weight": 10
+}, {
+"item_id": "flower2_seed",
+"texture": ExtResource("19_1sq1y"),
+"weight": 10
+}, {
+"item_id": "carrot_seed",
+"texture": ExtResource("20_tcfci"),
+"weight": 10
+}, {
+"item_id": "eggplant_seed",
+"texture": ExtResource("21_8j30e"),
+"weight": 5
+}])
+reset_mode = 2
+set_day = 2
+
+[node name="InteractionTile4" parent="Items" instance=ExtResource("17_5ss2y")]
+position = Vector2(-406, 405)
+loot_table = Array[Dictionary]([{
+"item_id": "flower1_seed",
+"texture": ExtResource("18_ii5k6"),
+"weight": 10
+}, {
+"item_id": "flower2_seed",
+"texture": ExtResource("19_1sq1y"),
+"weight": 10
+}, {
+"item_id": "carrot_seed",
+"texture": ExtResource("20_tcfci"),
+"weight": 10
+}, {
+"item_id": "eggplant_seed",
+"texture": ExtResource("21_8j30e"),
+"weight": 5
+}])
+reset_mode = 2
+set_day = 2
+
+[node name="InteractionTile5" parent="Items" instance=ExtResource("17_5ss2y")]
+position = Vector2(-342, 530)
+loot_table = Array[Dictionary]([{
+"item_id": "flower1_seed",
+"texture": ExtResource("18_ii5k6"),
+"weight": 10
+}, {
+"item_id": "flower2_seed",
+"texture": ExtResource("19_1sq1y"),
+"weight": 10
+}, {
+"item_id": "carrot_seed",
+"texture": ExtResource("20_tcfci"),
+"weight": 10
+}, {
+"item_id": "eggplant_seed",
+"texture": ExtResource("21_8j30e"),
+"weight": 5
+}])
+reset_mode = 2
+set_day = 5
+
+[node name="InteractionTile6" parent="Items" instance=ExtResource("17_5ss2y")]
+position = Vector2(-451, 456)
+loot_table = Array[Dictionary]([{
+"item_id": "flower1_seed",
+"texture": ExtResource("18_ii5k6"),
+"weight": 10
+}, {
+"item_id": "flower2_seed",
+"texture": ExtResource("19_1sq1y"),
+"weight": 10
+}, {
+"item_id": "carrot_seed",
+"texture": ExtResource("20_tcfci"),
+"weight": 10
+}, {
+"item_id": "eggplant_seed",
+"texture": ExtResource("21_8j30e"),
+"weight": 5
+}])
+reset_mode = 1
 set_day = 2

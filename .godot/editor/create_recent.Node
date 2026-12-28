@@ -1,3 +1,4 @@
+Node
 Node2D
 Marker2D
 AnimatedSprite2D
@@ -8,7 +9,6 @@ SubViewport
 SubViewportContainer
 Panel
 CanvasLayer
-Node
 ColorRect
 HBoxContainer
 Label
