@@ -8,9 +8,6 @@ extends CharacterBody2D
 @onready var sleep_spot = $"../FloorContainer/FifthFloor/SleepSpot"
 @onready var floor_manager = $"../FloorManager"
 
-
-
-
 var can_move := true
 var is_acting := false
 var is_collapsing := false

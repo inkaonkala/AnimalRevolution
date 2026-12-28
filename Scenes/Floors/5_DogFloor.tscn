@@ -6739,7 +6739,7 @@ set_day = 2
 [node name="InteractionTile6" parent="Items" instance=ExtResource("12_h4037")]
 position = Vector2(2075, 1282)
 loot_table = Array[Dictionary]([{
-"item_id": "muna_seed",
+"item_id": "eggplant_seed",
 "texture": ExtResource("18_r7dl1"),
 "weight": 10
 }])
