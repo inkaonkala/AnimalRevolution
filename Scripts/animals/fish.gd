@@ -57,7 +57,7 @@ func first_meeting() -> void:
 	await say_this("Ypu have enough pipes! Want to help FISH?")
 	
 	minigame_dialog.dialog_text = \
-		"Use 10 pipes to play the build_aquarium_game?"
+		"Use 10 pipes to play PIPES?"
 	minigame_dialog.popup_centered()
 	#state = State.NEUTRAL
 	#emit_emotion_changed()
@@ -87,38 +87,46 @@ func is_unlocked() -> bool:
 	return state != State.LOST
 	
 func minigame_triggered() -> void:
-	if has_joined:
+	if has_joined or has_triggered_minigame:
 		return
+		
 	if not pipe_check():
 		await say_this("Your pipes seemed to have dissapeared")
 		return
+	
+	var main := get_tree().current_scene
+	if main == null:
+		return
+			
 	has_triggered_minigame = true
-	
+	use_pipes()
 	game_start.play()
-	print("Minigame would happen here!")
+	print("Minigame should happen here!")
+	main.open_pipegame(self)
 	
-	var temp_minigameresult := true
-	complete_minigame(temp_minigameresult)
+	#var temp_minigameresult := true
+	#complete_minigame(temp_minigameresult)
 	
 func complete_minigame(was_success: bool) -> void:
 	has_triggered_minigame = false
 	
 	if not was_success:
 		await say_this("Blub! Let's try again with more pipes!")
+		DialogueManager.close()
 		return
-	if not pipe_check():
-		await say_this("We need more pipes!")
-		return
-	use_pipes()
+	#if not pipe_check():
+	#	await say_this("We need more pipes!")
+	#	return
 	
 	has_joined = true
 	state = State.HAPPY
-	move_to_basement()
+	#move_to_basement()
 	
 	if fish_text != null:
 		fish_sprite.texture = fish_text
 	emit_emotion_changed()
 	await say_this("I'll move to basement tank now!")
+	DialogueManager.close()
 
 func use_pipes() -> void:
 	var main := get_tree().current_scene

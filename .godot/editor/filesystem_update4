@@ -1,1 +1,3 @@
-res://Scenes/Floors/5_DogFloor.tscn
+res://Scenes/NPC/Fish.tscn
+res://Scripts/animals/fish.gd
+res://Scripts/main.gd

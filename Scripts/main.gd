@@ -16,10 +16,13 @@ var invi_order := []
 #MINIGAME STUFF
 const PIPE_GAMEWIN = preload("res://Scenes/pipe_game_window.tscn")
 var pipe_gamewin: CanvasLayer = null
+var current_fish: Node = null
 
-func open_pipegame() -> void:
+func open_pipegame(fish: Node) -> void:
 	if is_instance_valid(pipe_gamewin):
 		return
+	
+	current_fish = fish
 	pipe_gamewin = PIPE_GAMEWIN.instantiate()
 	add_child(pipe_gamewin)
 	
@@ -28,13 +31,13 @@ func open_pipegame() -> void:
 	pipe_gamewin.game_finished.connect(pipe_game_fin)
 
 func pipe_game_fin(success: bool) -> void:
-	player.can_move = true
 	pipe_gamewin = null
 	
-	if success:
-		print("BUBSY MOVES TO CELLAR")
-	else:
-		print("GAME FAIL")
+	if is_instance_valid(current_fish):
+		var fish = current_fish
+		current_fish = null
+		fish.complete_minigame(success)
+	player.can_move = true
 
 #MINIGAME END
 
