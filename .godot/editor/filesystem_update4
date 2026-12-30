@@ -1,3 +1,4 @@
-res://Scenes/NPC/Fish.tscn
+res://Scenes/Floors/Basement.tscn
 res://Scripts/animals/fish.gd
-res://Scripts/main.gd
+res://Scenes/Main.tscn
+res://Scripts/DayCycleLights.gd

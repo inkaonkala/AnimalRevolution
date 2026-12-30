@@ -1,6 +1,7 @@
+CanvasModulate
+Marker2D
 Node
 Node2D
-Marker2D
 AnimatedSprite2D
 TileMapLayer
 PanelContainer

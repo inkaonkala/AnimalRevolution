@@ -156,6 +156,9 @@ shape = SubResource("RectangleShape2D_dupsd")
 
 [node name="FishSpawn" type="Node2D" parent="."]
 
+[node name="fish1" type="Marker2D" parent="FishSpawn"]
+position = Vector2(805, -60)
+
 [node name="Tiles" type="Node2D" parent="."]
 
 [node name="ColliderTiles" type="TileMapLayer" parent="Tiles"]

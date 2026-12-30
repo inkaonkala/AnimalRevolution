@@ -9,7 +9,6 @@ enum State {
 }
 
 @export var fish_name := "Bubsy"
-@export var spawn_index := 0
 @export var aquarium_tex: Texture2D
 @export var fish_text: Texture2D
 
@@ -127,6 +126,7 @@ func complete_minigame(was_success: bool) -> void:
 	emit_emotion_changed()
 	await say_this("I'll move to basement tank now!")
 	DialogueManager.close()
+	move_to_basement()
 
 func use_pipes() -> void:
 	var main := get_tree().current_scene
@@ -139,13 +139,24 @@ func use_pipes() -> void:
 
 func move_to_basement() -> void:
 	var main := get_tree().current_scene
-	
 	if main == null:
 		return
-	
-	var basement := main.get_node_or_null("basement")
+
+	var basement := main.get_node_or_null("FloorContainer/Basement")
 	if basement == null:
 		push_warning("BASEMENT could not be found")
 		return
-	
-	#ADD PSAWN LOGIC HERE!
+
+	var spawn_points = basement.get_node("FishSpawn").get_children()
+
+	for spawn in spawn_points:
+		if spawn.get_meta("occupied", false):
+			continue
+
+		spawn.set_meta("occupied", true)
+
+		reparent(basement)
+		global_position = spawn.global_position
+		return
+
+	print("No room for more fish!")
