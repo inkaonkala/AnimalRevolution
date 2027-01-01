@@ -6838,40 +6838,44 @@ set_day = 5
 cooldown_seconds = 3.0
 
 [node name="Pipe7" parent="Items/pipes" instance=ExtResource("12_h4037")]
-position = Vector2(488, 1205)
+position = Vector2(488, 1209)
 loot_table = Array[Dictionary]([{
 "item_id": "pipe",
-ExtResource("19_pncfg"): "texture"
+"texture": ExtResource("19_pncfg")
 }])
-reset_mode = 2
-set_day = 9
+reset_mode = 1
+set_day = 5
+cooldown_seconds = 3.0
 
 [node name="Pipe8" parent="Items/pipes" instance=ExtResource("12_h4037")]
-position = Vector2(793, 1187)
+position = Vector2(784, 1238)
 loot_table = Array[Dictionary]([{
 "item_id": "pipe",
-ExtResource("19_pncfg"): "texture"
+"texture": ExtResource("19_pncfg")
 }])
-reset_mode = 2
-set_day = 9
+reset_mode = 1
+set_day = 5
+cooldown_seconds = 3.0
 
 [node name="Pipe9" parent="Items/pipes" instance=ExtResource("12_h4037")]
-position = Vector2(580, 2847)
+position = Vector2(540, 2874)
 loot_table = Array[Dictionary]([{
 "item_id": "pipe",
-ExtResource("19_pncfg"): "texture"
+"texture": ExtResource("19_pncfg")
 }])
-reset_mode = 2
-set_day = 9
+reset_mode = 1
+set_day = 5
+cooldown_seconds = 3.0
 
 [node name="Pipe10" parent="Items/pipes" instance=ExtResource("12_h4037")]
-position = Vector2(1060, 2839)
+position = Vector2(1051, 2874)
 loot_table = Array[Dictionary]([{
 "item_id": "pipe",
-ExtResource("19_pncfg"): "texture"
+"texture": ExtResource("19_pncfg")
 }])
-reset_mode = 2
-set_day = 9
+reset_mode = 1
+set_day = 5
+cooldown_seconds = 3.0
 
 [node name="Doors" type="Node2D" parent="."]
 position = Vector2(3067, 2146)
